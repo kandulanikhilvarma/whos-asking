@@ -1,0 +1,90 @@
+.page {
+  display: grid;
+  gap: var(--s3);
+  padding-block: var(--s4);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+.title {
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--s2);
+}
+.choices button {
+  min-height: 4rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: var(--corner);
+  background: var(--raised);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+}
+.choices button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.answer {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: var(--s3) var(--s4);
+  border: 2px solid var(--line);
+  border-radius: var(--corner);
+  background: var(--raised);
+}
+.answer[data-outcome="slow-down"] {
+  border-color: var(--pause);
+  background: var(--pause);
+  color: var(--on-pause);
+}
+.answer[data-outcome="hang-up"] {
+  border-color: var(--stop);
+  background: var(--stop);
+  color: var(--on-stop);
+}
+.answer h2 {
+  margin-bottom: var(--s1);
+}
+.after {
+  display: grid;
+  gap: var(--s2);
+}
+.after h2 {
+  font-size: var(--h3);
+}
+.after ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.after li {
+  padding-block: 0.3rem;
+}
+.where {
+  font-size: 1.0625rem;
+  color: var(--soft);
+}
+.where button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+@media (max-width: 36rem) {
+  .answer {
+    gap: var(--s3);
+    padding: var(--s3) var(--s2);
+  }
+}
+@media (min-width: 60rem) and (min-height: 40rem) {
+  .choices {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

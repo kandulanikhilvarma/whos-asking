@@ -1,0 +1,86 @@
+/* Sized in em, so one font-size scales the whole door. */
+.frame {
+  position: relative;
+  flex: none;
+  width: 9em;
+  height: 15.5em;
+  border: 0.5em solid var(--raised);
+  border-bottom: 0;
+  outline: 1px solid var(--line);
+  background: #f6d98c;
+  perspective: 34em;
+}
+.leaf {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template: 5.4em 6.6em / 1fr 1fr;
+  align-content: center;
+  gap: 0.7em 0.7em;
+  padding: 0 0.9em;
+  background: var(--door);
+  transform-origin: left;
+  transform: rotateY(-62deg);
+  transition: transform var(--swing);
+}
+.panel {
+  border: 0.14em solid;
+  border-color: #0a4132 #1d7a60 #1d7a60 #0a4132;
+}
+.eye,
+.knob,
+.slot {
+  position: absolute;
+  background: var(--brass);
+}
+.eye {
+  left: calc(50% - 0.32em);
+  top: 3.2em;
+  width: 0.64em;
+  height: 0.64em;
+  border: 0.14em solid #e0bb6a;
+  border-radius: 50%;
+  background: #1a1408;
+}
+.slot {
+  left: calc(50% - 1.35em);
+  top: 7.35em;
+  width: 2.7em;
+  height: 0.62em;
+}
+.knob {
+  right: 0.35em;
+  top: 7.8em;
+  width: 0.85em;
+  height: 0.85em;
+  border-radius: 50%;
+}
+.chain {
+  position: absolute;
+  right: -0.35em;
+  top: 5em;
+  width: 3.4em;
+  overflow: visible;
+  opacity: 0;
+  transition: opacity 160ms;
+}
+.chain path {
+  fill: none;
+  stroke: var(--brass);
+  stroke-width: 3.4;
+  stroke-dasharray: 5 2.4;
+}
+.chain circle {
+  fill: var(--brass);
+}
+
+.frame[data-outcome="slow-down"] .leaf {
+  transform: rotateY(-24deg);
+}
+.frame[data-outcome="slow-down"] .chain {
+  opacity: 1;
+}
+.frame[data-outcome="hang-up"] .leaf {
+  transform: none;
+  transition-duration: 240ms;
+}

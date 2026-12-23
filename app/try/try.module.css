@@ -1,0 +1,7 @@
+.page {
+  padding-block: var(--s4) var(--s5);
+}
+.title {
+  margin-bottom: var(--s4);
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+}

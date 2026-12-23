@@ -1,0 +1,81 @@
+.page {
+  display: grid;
+  gap: var(--s4) var(--s5);
+  padding-block: var(--s4);
+}
+.about {
+  display: grid;
+  gap: var(--s3);
+  align-content: start;
+  justify-items: start;
+}
+.about h1 {
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+}
+.card {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 2px solid var(--ink);
+  border-radius: var(--corner);
+  background: var(--raised);
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+.card h2 {
+  margin-bottom: var(--s3);
+}
+.card ul {
+  display: grid;
+  gap: var(--s3);
+}
+.card strong {
+  display: block;
+  font-size: 1.625rem;
+  line-height: 1.15;
+}
+.card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--s2) var(--s3);
+  margin-top: var(--s4);
+  align-items: end;
+}
+.card dt {
+  font-weight: 700;
+}
+.card dd {
+  min-height: 2rem;
+  border-bottom: 1.5px solid var(--ink);
+}
+.card .given {
+  border: 0;
+  min-height: 0;
+}
+@media screen and (max-width: 30rem) {
+  .card dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .card dd {
+    margin-bottom: var(--s3);
+    overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 60rem) {
+  .page {
+    grid-template-columns: 1fr 1.5fr;
+  }
+}
+@media print {
+  .page {
+    display: block;
+    padding: 0;
+  }
+  .card {
+    border: 0;
+    padding: 0;
+    font-size: 15pt;
+  }
+  .card strong {
+    font-size: 21pt;
+  }
+}
