@@ -13,6 +13,7 @@ import { hints, units, type Hint } from "../core/meaning.ts";
 import { again } from "./again.ts";
 import { MODELS, type Part } from "./models.ts";
 import { RATE, Segmenter } from "./segment.ts";
+import { steady } from "./steady.ts";
 import type { FromWorker, ToWorker } from "./mind.ts";
 
 const port = self as unknown as DedicatedWorkerGlobalScope;
@@ -20,10 +21,21 @@ const tell = (message: FromWorker) => port.postMessage(message);
 
 env.allowLocalModels = false;
 env.useWasmCache = false;
+const get = steady(fetch.bind(port));
+env.fetch = get;
 // Safari before 26 can't run the newer build of the runtime.
 const old = /^((?!chrome|android).)*safari/i.test(navigator.userAgent) && !("gpu" in navigator);
 const runtime = `${port.location.origin}/ort/ort-wasm-simd-threaded${old ? "" : ".asyncify"}`;
 env.backends.onnx.wasm!.wasmPaths = { mjs: `${runtime}.mjs`, wasm: `${runtime}.wasm` };
+
+/** The runtime remembers a failed start for good, so its file is fetched here, where trying again works. */
+async function engine() {
+  const wasm = env.backends.onnx.wasm!;
+  if (wasm.wasmBinary) return;
+  const reply = await get(`${runtime}.wasm`);
+  if (!reply.ok) throw new Error(`The runtime answered ${reply.status}.`);
+  wasm.wasmBinary = await reply.arrayBuffer();
+}
 
 const LOAD = {
   async ear(progress_callback: (p: ProgressInfo) => void) {
@@ -58,13 +70,17 @@ async function load(part: Part) {
   if (!ready[part]) {
     const files = new Map<string, number>();
     let last = 0;
-    (ready as Record<Part, unknown>)[part] = await again<unknown>(() => LOAD[part]((p) => {
+    const progress = (p: ProgressInfo) => {
       if (p.status !== "progress") return;
       files.set(p.name + p.file, p.loaded);
       if (Date.now() - last < 120) return;
       last = Date.now();
       tell({ type: "progress", part, loaded: [...files.values()].reduce((a, b) => a + b, 0) });
-    }));
+    };
+    (ready as Record<Part, unknown>)[part] = await again<unknown>(async () => {
+      await engine();
+      return LOAD[part](progress);
+    });
   }
   tell({ type: "ready", part });
 }
