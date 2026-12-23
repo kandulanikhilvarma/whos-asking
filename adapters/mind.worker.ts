@@ -10,6 +10,7 @@ import {
 } from "@huggingface/transformers";
 import { HYPOTHESIS, hunch, premise, suspicion } from "../core/hunch.ts";
 import { hints, units, type Hint } from "../core/meaning.ts";
+import { again } from "./again.ts";
 import { MODELS, type Part } from "./models.ts";
 import { RATE, Segmenter } from "./segment.ts";
 import type { FromWorker, ToWorker } from "./mind.ts";
@@ -57,13 +58,13 @@ async function load(part: Part) {
   if (!ready[part]) {
     const files = new Map<string, number>();
     let last = 0;
-    (ready as Record<Part, unknown>)[part] = await LOAD[part]((p) => {
+    (ready as Record<Part, unknown>)[part] = await again<unknown>(() => LOAD[part]((p) => {
       if (p.status !== "progress") return;
       files.set(p.name + p.file, p.loaded);
       if (Date.now() - last < 120) return;
       last = Date.now();
       tell({ type: "progress", part, loaded: [...files.values()].reduce((a, b) => a + b, 0) });
-    });
+    }));
   }
   tell({ type: "ready", part });
 }

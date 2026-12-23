@@ -56,9 +56,13 @@ test("the meaning reader catches a request the phrases miss", async ({ page }) =
     return said;
   };
   console.log("rules alone:", (await check()).split("\n")[0]);
+  // The connection drops the first time the big file is asked for. It has to arrive anyway.
+  let drops = 0;
+  await page.context().route(/model_quantized\.onnx/, (r) => (drops++ ? r.continue() : r.abort("connectionreset")));
   await page.getByText("Better ears, bigger downloads").click();
   await page.getByRole("button", { name: "Download 24 MB" }).click();
-  await expect(page.getByText("Ready", { exact: true })).toBeVisible({ timeout: 120_000 });
+  await expect(page.getByText("Ready", { exact: true })).toBeVisible({ timeout: 240_000 });
+  expect(drops).toBeGreaterThan(1);
   const after = await check();
   console.log("with the meaning reader:", after.split("\n")[0]);
   expect(after).not.toContain("Nothing odd yet");
