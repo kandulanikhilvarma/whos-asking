@@ -1,8 +1,8 @@
-<a href="https://whos-asking-app.vercel.app"><img src="app/opengraph-image.jpg" alt="A green front door held on a brass chain. Beside it: Who's asking? Six voice agents that stand between you and a scam call."></a>
+<a href="https://whos-asking-gamma.vercel.app"><img src="app/opengraph-image.jpg" alt="A green front door held on a brass chain. Beside it: Who's asking? Six voice agents that stand between you and a scam call."></a>
 
 A caller wants a code, money or a promise to keep quiet. These agents listen with you, mark the words that gave it away, and tell you when to hang up. It runs in your browser, with no account.
 
-**[Try it at whos-asking-app.vercel.app](https://whos-asking-app.vercel.app)**. On a call right now? **[Open this instead](https://whos-asking-app.vercel.app/now)**.
+**[Try it at whos-asking-gamma.vercel.app](https://whos-asking-gamma.vercel.app)**. On a call right now? **[Open this instead](https://whos-asking-gamma.vercel.app/now)**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/call-dark.svg">
@@ -21,7 +21,7 @@ A caller wants a code, money or a promise to keep quiet. These agents listen wit
 3. If you shared a code, a password or money, ring your bank first.
 4. Report it. India: call **1930** or use [cybercrime.gov.in](https://cybercrime.gov.in). US: [reportfraud.ftc.gov](https://reportfraud.ftc.gov).
 
-Not sure what it was? Type what they said [at the desk](https://whos-asking-app.vercel.app/try) and see which parts stand out.
+Not sure what it was? Type what they said [at the desk](https://whos-asking-gamma.vercel.app/try) and see which parts stand out.
 
 </details>
 
@@ -30,7 +30,7 @@ Not sure what it was? Type what they said [at the desk](https://whos-asking-app.
 
 <br>
 
-Agree on a family word, face to face. A copied voice won't know it. Then print the [fridge card](https://whos-asking-app.vercel.app/card) and stick it by the phone.
+Agree on a family word, face to face. A copied voice won't know it. Then print the [fridge card](https://whos-asking-gamma.vercel.app/card) and stick it by the phone.
 
 The Sparring partner plays a short, softened scam so you can both practise saying no. It takes a couple of minutes and nobody is keeping score.
 
@@ -107,11 +107,11 @@ On the 24 held-back calls, the Listener warned before the dangerous request in *
 
 On two public sets of machine-written calls it slowed down 26 and 35 of 80 honest calls, which is too many. That comes from an optional second model, and you can leave it off.
 
-We wrote the held-back calls ourselves and scored them twice. Accents, bad speakers and noisy rooms are untested. The phone route has tests but has never taken a live call. [All the scores](https://whos-asking-app.vercel.app/lineup), misses included.
+We wrote the held-back calls ourselves and scored them twice. Accents, bad speakers and noisy rooms are untested. The phone route has tests but has never taken a live call. [All the scores](https://whos-asking-gamma.vercel.app/lineup), misses included.
 
 ## Privacy
 
-Sound becomes text on your device and is then dropped. If you add your own AI Gateway key for livelier voices, the words of the call go to Vercel and the model provider, and the settings say so before you switch it on. The [privacy page](https://whos-asking-app.vercel.app/privacy) covers consent laws too.
+Sound becomes text on your device and is then dropped. If you add your own AI Gateway key for livelier voices, the words of the call go to Vercel and the model provider, and the settings say so before you switch it on. The [privacy page](https://whos-asking-gamma.vercel.app/privacy) covers consent laws too.
 
 ## Credits
 

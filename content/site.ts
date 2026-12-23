@@ -2,7 +2,7 @@ import type { AgentId, Outcome, Region } from "../core/types.ts";
 
 export const SITE = {
   name: "Who's Asking",
-  url: "https://whos-asking-app.vercel.app",
+  url: "https://whos-asking-gamma.vercel.app",
   repo: "https://github.com/kandulanikhilvarma/whos-asking",
   line: "Six voice agents that stand between you and a scam call. They run in your browser, show the words that worried them, and never tell you a call is safe.",
 } as const;
