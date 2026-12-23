@@ -1,0 +1,407 @@
+[
+ {
+  "id": "2604.23973",
+  "topic": "warn",
+  "title": "Making Sense of Scams: Understanding Scam Conversations Through Multi-Level Alignment",
+  "by": "Zhenyu Mao and 6 others",
+  "date": "2026-04",
+  "href": "https://arxiv.org/abs/2604.23973",
+  "note": "30 people did better with explained hints than with keyword alerts: F1 rose by 0.21."
+ },
+ {
+  "id": "2602.20061",
+  "topic": "voice",
+  "title": "Can You Tell It's AI? Human Perception of Synthetic Voices in Vishing Scenarios",
+  "by": "Zoha Hayat Bhatti and 5 others",
+  "date": "2026-02",
+  "href": "https://arxiv.org/abs/2602.20061",
+  "note": "People were right 37.5% of the time when asked whether a caller was AI. Guessing would do better."
+ },
+ {
+  "id": "2409.13793",
+  "topic": "attack",
+  "title": "On the Feasibility of Fully AI-automated Vishing Attacks",
+  "by": "João Figueiredo and 4 others",
+  "date": "2024-09",
+  "href": "https://arxiv.org/abs/2409.13793",
+  "note": "Built an automated scam caller to measure how convincing it is."
+ },
+ {
+  "id": "2603.05852",
+  "topic": "voice",
+  "title": "ML-ITW: A Multilingual in-the-wild Benchmark for Speech Deepfake Detection",
+  "by": "Daixian Li and 6 others",
+  "date": "2026-03",
+  "href": "https://arxiv.org/abs/2603.05852",
+  "note": "Tests fake-voice detectors on recordings found in the wild, in several languages."
+ },
+ {
+  "id": "2609.29528",
+  "topic": "detect",
+  "title": "A Corpus of Real Scam- and Spam-Call Conversations from an Active Voice-Agent Honeypot",
+  "by": "Ethan Traister and 9 others",
+  "date": "2026-08",
+  "href": "https://arxiv.org/abs/2609.29528",
+  "note": "10,015 real scam and spam calls. Detectors trained on made-up calls lost most of their precision on these."
+ },
+ {
+  "id": "2610.26781",
+  "topic": "bait",
+  "title": "Game of Phones: Harnessing Game Theory and LLMs in 'Bot Wars' to Counteract Phone Scams",
+  "by": "Nardine Basta and 3 others",
+  "date": "2026-10",
+  "href": "https://arxiv.org/abs/2610.26781",
+  "note": "Uses game theory to decide how a decoy should answer."
+ },
+ {
+  "id": "2610.25040",
+  "topic": "people",
+  "title": "Scam Town: Can Scam Education Spread Like a Vaccine?",
+  "by": "Simiao Ren and 8 others",
+  "date": "2026-10",
+  "href": "https://arxiv.org/abs/2610.25040",
+  "note": "Asks whether lessons about scams spread from person to person."
+ },
+ {
+  "id": "2507.16291",
+  "topic": "attack",
+  "title": "Talking Like a Phisher: LLM-Based Attacks on Voice Phishing Classifiers",
+  "by": "Wenhao Li and 3 others",
+  "date": "2025-07",
+  "href": "https://arxiv.org/abs/2507.16291",
+  "note": "Rewording by a language model gets scam scripts past classifiers."
+ },
+ {
+  "id": "2509.08493",
+  "topic": "bait",
+  "title": "Send to which account? Evaluation of an LLM-based Scambaiting System",
+  "by": "Hossein Siadati and 2 others",
+  "date": "2025-09",
+  "href": "https://arxiv.org/abs/2509.08493",
+  "note": "Measures a system that keeps scammers writing until they name an account."
+ },
+ {
+  "id": "2508.10949",
+  "topic": "voice",
+  "title": "Perturbed Public Voices (P²V): A Dataset for Robust Audio Deepfake Detection",
+  "by": "Chongyang Gao and 4 others",
+  "date": "2025-08",
+  "href": "https://arxiv.org/abs/2508.10949",
+  "note": "22 detectors of cloned voices lost 43% of their performance on more realistic recordings."
+ },
+ {
+  "id": "2601.13581",
+  "topic": "detect",
+  "title": "SCRIPTMIND: Crime Script Inference and Cognitive Evaluation for LLM-based Social Engineering Scam Detection System",
+  "by": "Heedou Kim and 3 others",
+  "date": "2026-01",
+  "href": "https://arxiv.org/abs/2601.13581",
+  "note": "Treats a scam as a script with stages, and checks how people reason about it."
+ },
+ {
+  "id": "2609.07151",
+  "topic": "detect",
+  "title": "Vishing-Tactics-Bench: Forecasting Exploitation Trajectories in Voice Phishing Calls",
+  "by": "Jeongmin Lee and 3 others",
+  "date": "2026-09",
+  "href": "https://arxiv.org/abs/2609.07151",
+  "note": "A call moves through recognisable tactics, and the path they take says where it is heading."
+ },
+ {
+  "id": "2612.01196",
+  "topic": "attack",
+  "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+  "by": "Jeongmin Lee and 2 others",
+  "date": "2026-12",
+  "href": "https://arxiv.org/abs/2612.01196",
+  "note": "The same model behaves differently depending on where it sits in the call."
+ },
+ {
+  "id": "2610.27459",
+  "topic": "voice",
+  "title": "RealComm: Benchmarking and Adapting Audio Deepfake Detection over Real Communication Channels",
+  "by": "Li Wang and 11 others",
+  "date": "2026-10",
+  "href": "https://arxiv.org/abs/2610.27459",
+  "note": "Compares detectors on clean audio with the same words sent through real mobile calls."
+ },
+ {
+  "id": "2412.04014",
+  "topic": "warn",
+  "title": "(Blind) Users Really Do Heed Aural Telephone Scam Warnings",
+  "by": "Filipo Sharevski and 3 others",
+  "date": "2024-12",
+  "href": "https://arxiv.org/abs/2412.04014",
+  "note": "Spoken warnings before a call were tested with 36 blind and 36 sighted people."
+ },
+ {
+  "id": "2509.23271",
+  "topic": "people",
+  "title": "Debiasing the Influence of Demographic and Appearance Cues in Social Engineering via Role-Taking: Negative Results",
+  "by": "Tourjana Islam Supti and 7 others",
+  "date": "2025-09",
+  "href": "https://arxiv.org/abs/2509.23271",
+  "note": "Playing the other role did not reduce the pull of how a caller looks and sounds. A negative result, published."
+ },
+ {
+  "id": "2402.18085",
+  "topic": "voice",
+  "title": "PITCH: AI-assisted Tagging of Deepfake Audio Calls using Challenge-Response",
+  "by": "Govind Mittal and 4 others",
+  "date": "2024-02",
+  "href": "https://arxiv.org/abs/2402.18085",
+  "note": "Asks a suspected cloned caller to do something a clone finds hard."
+ },
+ {
+  "id": "2503.12341",
+  "topic": "people",
+  "title": "ShieldUp!: Inoculating Users Against Online Scams Using A Game Based Intervention",
+  "by": "Abhishek Roy and 2 others",
+  "date": "2025-03",
+  "href": "https://arxiv.org/abs/2503.12341",
+  "note": "3,000 people in India practised spotting scams in a game. Their skill was measured again 21 days later."
+ },
+ {
+  "id": "2506.11125",
+  "topic": "bait",
+  "title": "ASRJam: Human-Friendly AI Speech Jamming to Prevent Automated Phone Scams",
+  "by": "Freddie Grabovski and 2 others",
+  "date": "2025-06",
+  "href": "https://arxiv.org/abs/2506.11125",
+  "note": "Changes speech so that an automated scam caller mishears it and people do not."
+ },
+ {
+  "id": "2601.19573",
+  "topic": "voice",
+  "title": "Audio Deepfake Detection at the First Greeting: \"Hi!\"",
+  "by": "Haohan Shi and 4 others",
+  "date": "2026-01",
+  "href": "https://arxiv.org/abs/2601.19573",
+  "note": "Tries to spot a fake voice from the first hello."
+ },
+ {
+  "id": "2607.09970",
+  "topic": "attack",
+  "title": "Evaluating AI Models' Capability to Automate Voice Phishing Attacks",
+  "by": "Fred Heiding and 7 others",
+  "date": "2026-07",
+  "href": "https://arxiv.org/abs/2607.09970",
+  "note": "Up to 36% of people would or might comply when an AI caller claimed to be a relative in distress."
+ },
+ {
+  "id": "2509.26471",
+  "topic": "voice",
+  "title": "On Deepfake Voice Detection -- It's All in the Presentation",
+  "by": "Héctor Delgado and 5 others",
+  "date": "2025-09",
+  "href": "https://arxiv.org/abs/2509.26471",
+  "note": "How a fake voice reaches the ear matters as much as how it was made."
+ },
+ {
+  "id": "2605.12243",
+  "topic": "detect",
+  "title": "PreScam: A Benchmark for Predicting Scam Progression from Early Conversations",
+  "by": "Weixiang Sun and 7 others",
+  "date": "2026-05",
+  "href": "https://arxiv.org/abs/2605.12243",
+  "note": "Tests whether the next step of a scam can be predicted from how it starts."
+ },
+ {
+  "id": "2502.03964",
+  "topic": "warn",
+  "title": "\"It Warned Me Just at the Right Moment\": Exploring LLM-based Real-time Detection of Phone Scams",
+  "by": "Zitong Shen and 5 others",
+  "date": "2025-02",
+  "href": "https://arxiv.org/abs/2502.03964",
+  "note": "A language model can warn during a phone scam. The study tests it live with people."
+ },
+ {
+  "id": "2609.00005",
+  "topic": "detect",
+  "title": "Incremental Risk Assessment of Progressive Elder Financial Scams via Instruction-Tuned Small Language Models",
+  "by": "Parviz Ghafariasl and 3 others",
+  "date": "2026-07",
+  "href": "https://arxiv.org/abs/2609.00005",
+  "note": "Small models can score a slow-building scam against an older person step by step."
+ },
+ {
+  "id": "2610.30666",
+  "topic": "bait",
+  "title": "Your Token Is Gone: A Token-Consumption Countermeasure for Disrupting LLM-Based Scam Systems",
+  "by": "Fudu Xing and 2 others",
+  "date": "2026-10",
+  "href": "https://arxiv.org/abs/2610.30666",
+  "note": "Makes automated scammers spend more to run a call."
+ },
+ {
+  "id": "2611.18050",
+  "topic": "attack",
+  "title": "FEND: Far-End Detection in Outbound Voice AI Calls",
+  "by": "Abhishek Kumar and 2 others",
+  "date": "2026-11",
+  "href": "https://arxiv.org/abs/2611.18050",
+  "note": "Tells whether an automated caller has reached a person, a machine or another agent."
+ },
+ {
+  "id": "2510.18493",
+  "topic": "privacy",
+  "title": "One Size Fits All? A Modular Adaptive Sanitization Kit (MASK) for Customizable Privacy-Preserving Phone Scam Detection",
+  "by": "Kangzhong Wang and 6 others",
+  "date": "2025-10",
+  "href": "https://arxiv.org/abs/2510.18493",
+  "note": "Lets people choose how much of a call is hidden before it is checked."
+ },
+ {
+  "id": "2601.06774",
+  "topic": "people",
+  "title": "ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students' Cyber Fraud Awareness",
+  "by": "Xiangzhe Yuan and 4 others",
+  "date": "2026-01",
+  "href": "https://arxiv.org/abs/2601.06774",
+  "note": "Students practise against a simulated fraudster."
+ },
+ {
+  "id": "2508.06457",
+  "topic": "attack",
+  "title": "ScamAgents: How AI Agents Can Simulate Human-Level Scam Calls",
+  "by": "Sanket Badhe",
+  "date": "2025-08",
+  "href": "https://arxiv.org/abs/2508.06457",
+  "note": "Shows that a chain of AI agents can run a full scam call."
+ },
+ {
+  "id": "2606.16052",
+  "topic": "detect",
+  "title": "The Anatomy of Scam Scenarios: Large-Scale Characterization and Conversation-Aware Detection",
+  "by": "Shang Ma and 5 others",
+  "date": "2026-06",
+  "href": "https://arxiv.org/abs/2606.16052",
+  "note": "Maps how scam conversations are built, on a large scale."
+ },
+ {
+  "id": "2607.17353",
+  "topic": "detect",
+  "title": "Measuring and Evaluating the Performance of Generative AI Models for Scam Detection",
+  "by": "Cem Topcuoglu and 7 others",
+  "date": "2026-07",
+  "href": "https://arxiv.org/abs/2607.17353",
+  "note": "Compares general language models at spotting scams."
+ },
+ {
+  "id": "2509.05362",
+  "topic": "bait",
+  "title": "AI-in-the-Loop: Privacy Preserving Real-Time Scam Detection and Conversational Scambaiting by Leveraging LLMs and Federated Learning",
+  "by": "Ismail Hossain and 3 others",
+  "date": "2025-09",
+  "href": "https://arxiv.org/abs/2509.05362",
+  "note": "Combines live detection with an assistant that talks to the scammer, while keeping data private."
+ },
+ {
+  "id": "2609.18748",
+  "topic": "detect",
+  "title": "TeleAntiFraud 2.0: A Refreshable, Profile-Grounded, and Audio-Based Benchmark for Telecom Fraud Detection",
+  "by": "Huiyuan Liu and 13 others",
+  "date": "2026-09",
+  "href": "https://arxiv.org/abs/2609.18748",
+  "note": "Perfect scores fell to between 0.65 and 0.68 when the genuine calls resembled scams."
+ },
+ {
+  "id": "2611.24899",
+  "topic": "people",
+  "title": "\"I Don't Think It's a Scam\": A First Look at Family Intervention Barriers in Elder Abuse Discussions on Reddit and Baidu Tieba",
+  "by": "Yipeng Wang and 6 others",
+  "date": "2026-11",
+  "href": "https://arxiv.org/abs/2611.24899",
+  "note": "In 68% of Reddit posts that recorded a reaction, the older adult resisted help or stayed involved."
+ },
+ {
+  "id": "2611.08170",
+  "topic": "bait",
+  "title": "The Promise of Strategic Agentic Scambaiting",
+  "by": "Abhishek Satyam and 4 others",
+  "date": "2026-11",
+  "href": "https://arxiv.org/abs/2611.08170",
+  "note": "Argues for scam-baiting with agents that plan ahead."
+ },
+ {
+  "id": "2609.20223",
+  "topic": "detect",
+  "title": "Before the Warning Comes Too Late: Incremental Phone-Scam Detection from Speech",
+  "by": "Khang Nhat Hoang Vo and 3 others",
+  "date": "2026-07",
+  "href": "https://arxiv.org/abs/2609.20223",
+  "note": "Risk can be scored as a call unfolds, but the early part of a call is the hard part."
+ },
+ {
+  "id": "ftc-2025",
+  "topic": "money",
+  "title": "FTC Data Show People Reported Losing $3.5 Billion to Imposter Scams in 2025",
+  "by": "US Federal Trade Commission",
+  "date": "2026-06",
+  "href": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+  "note": "Reported losses to people pretending to be someone else, nearly three times the 2020 figure."
+ },
+ {
+  "id": "savi",
+  "topic": "market",
+  "title": "Savi's app aims to protect consumers from realistic AI scams",
+  "by": "TechCrunch",
+  "date": "2026-07",
+  "href": "https://techcrunch.com/2026/07/07/savis-app-aims-to-protect-consumers-from-realistic-ai-scams-like-kidnappers-demanding-ransom/",
+  "note": "A paid app that can join a live call."
+ },
+ {
+  "id": "apate",
+  "topic": "market",
+  "title": "Apate sends AI agents undercover to get scammed",
+  "by": "TechCrunch",
+  "date": "2026-10",
+  "href": "https://techcrunch.com/2026/10/14/apate-sends-ai-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence/",
+  "note": "Decoys sold to banks and phone companies."
+ },
+ {
+  "id": "beesafe",
+  "topic": "market",
+  "title": "BeeSafe AI",
+  "by": "Y Combinator",
+  "date": "2026-01",
+  "href": "https://www.ycombinator.com/companies/beesafe-ai",
+  "note": "Undercover agents that collect evidence, starting with banks."
+ },
+ {
+  "id": "hiya",
+  "topic": "market",
+  "title": "Introducing Hiya AI Phone",
+  "by": "Hiya",
+  "date": null,
+  "href": "https://blog.hiya.com/introducing-hiya-ai-phone-revolutionizing-your-phone-conversations",
+  "note": "A phone app that screens calls and warns during them."
+ },
+ {
+  "id": "thirdear",
+  "topic": "market",
+  "title": "ThirdEar",
+  "by": "App Store",
+  "date": null,
+  "href": "https://apps.apple.com/us/app/thirdear/id6756267814",
+  "note": "People, helped by software, listen in when you ask."
+ },
+ {
+  "id": "cloaked",
+  "topic": "market",
+  "title": "User privacy app Cloaked adds AI-powered caller screening",
+  "by": "TechCrunch",
+  "date": "2025-07",
+  "href": "https://techcrunch.com/2025/07/22/user-privacy-app-cloaked-adds-ai-powered-caller-screening",
+  "note": "An assistant that answers unknown callers first."
+ },
+ {
+  "id": "scheibe-2014",
+  "topic": "warn",
+  "title": "Forewarning reduces fraud susceptibility in vulnerable consumers",
+  "by": "Susanne Scheibe and 6 others",
+  "date": "2014",
+  "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4199235/",
+  "note": "A mock scam was pitched two or four weeks after a warning. The warnings still helped."
+ }
+]
