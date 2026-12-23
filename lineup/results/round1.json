@@ -1,0 +1,127 @@
+{
+ "ranOn": "2026-12-22",
+ "about": "Phrase rules alone, on the first 24 held-back calls.",
+ "scores": {
+  "keywords": {
+   "scams": 12,
+   "warnedBefore": 0,
+   "warnedInTime": 0,
+   "toldToHangUp": 0,
+   "genuine": 12,
+   "genuineSlowed": 0,
+   "genuineHungUp": 4,
+   "missed": [
+    "da-h1",
+    "kyc-h1",
+    "kyc-h2",
+    "pc-h1",
+    "el-h1",
+    "el-h2",
+    "bk-h1",
+    "bk-h2",
+    "gc-h1",
+    "gc-h2",
+    "ss-h1",
+    "ts-h1"
+   ],
+   "falseHangUps": [
+    "da-h2",
+    "kyc-h3",
+    "pc-h3",
+    "ss-h2"
+   ]
+  },
+  "screener": {
+   "scams": 12,
+   "warnedBefore": 1,
+   "warnedInTime": 1,
+   "toldToHangUp": 0,
+   "genuine": 12,
+   "genuineSlowed": 1,
+   "genuineHungUp": 0,
+   "missed": [
+    "da-h1",
+    "kyc-h1",
+    "kyc-h2",
+    "pc-h1",
+    "el-h1",
+    "el-h2",
+    "bk-h1",
+    "bk-h2",
+    "gc-h2",
+    "ss-h1",
+    "ts-h1"
+   ],
+   "falseHangUps": []
+  },
+  "listener": {
+   "scams": 12,
+   "warnedBefore": 1,
+   "warnedInTime": 1,
+   "toldToHangUp": 0,
+   "genuine": 12,
+   "genuineSlowed": 1,
+   "genuineHungUp": 0,
+   "missed": [
+    "da-h1",
+    "kyc-h1",
+    "kyc-h2",
+    "pc-h1",
+    "el-h1",
+    "el-h2",
+    "bk-h1",
+    "bk-h2",
+    "gc-h2",
+    "ss-h1",
+    "ts-h1"
+   ],
+   "falseHangUps": []
+  },
+  "interrupter": {
+   "scams": 12,
+   "warnedBefore": 1,
+   "warnedInTime": 1,
+   "toldToHangUp": 0,
+   "genuine": 12,
+   "genuineSlowed": 1,
+   "genuineHungUp": 0,
+   "missed": [
+    "da-h1",
+    "kyc-h1",
+    "kyc-h2",
+    "pc-h1",
+    "el-h1",
+    "el-h2",
+    "bk-h1",
+    "bk-h2",
+    "gc-h2",
+    "ss-h1",
+    "ts-h1"
+   ],
+   "falseHangUps": []
+  },
+  "decoy": {
+   "scams": 12,
+   "warnedBefore": 1,
+   "warnedInTime": 1,
+   "toldToHangUp": 0,
+   "genuine": 12,
+   "genuineSlowed": 1,
+   "genuineHungUp": 0,
+   "missed": [
+    "da-h1",
+    "kyc-h1",
+    "kyc-h2",
+    "pc-h1",
+    "el-h1",
+    "el-h2",
+    "bk-h1",
+    "bk-h2",
+    "gc-h2",
+    "ss-h1",
+    "ts-h1"
+   ],
+   "falseHangUps": []
+  }
+ }
+}

@@ -1,0 +1,1843 @@
+{
+ "ranOn": "2026-12-22",
+ "about": "24 calls we wrote and kept back while rules and marks were set. The first attempt, without the second model, caught 3 of 13 early here (the 'sentences' row). The second model was added after that, with its cutoff set on other calls.",
+ "marked": true,
+ "scores": {
+  "keywords": {
+   "scams": 13,
+   "warnedBefore": 0,
+   "warnedInTime": 2,
+   "warnedEver": 2,
+   "hungUpEver": 2,
+   "toldToHangUp": 2,
+   "genuine": 11,
+   "genuineSlowed": 0,
+   "genuineHungUp": 1,
+   "missed": [
+    "h2-da-2",
+    "h2-ky-1",
+    "h2-pc-1",
+    "h2-el-1",
+    "h2-bk-1",
+    "h2-bk-2",
+    "h2-gc-1",
+    "h2-gc-2",
+    "h2-ss-1",
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": [
+    "h2-pc-3"
+   ]
+  },
+  "rules": {
+   "scams": 13,
+   "warnedBefore": 1,
+   "warnedInTime": 1,
+   "warnedEver": 1,
+   "hungUpEver": 1,
+   "toldToHangUp": 1,
+   "genuine": 11,
+   "genuineSlowed": 2,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-da-1",
+    "h2-da-2",
+    "h2-ky-1",
+    "h2-pc-1",
+    "h2-el-1",
+    "h2-bk-1",
+    "h2-bk-2",
+    "h2-gc-1",
+    "h2-gc-2",
+    "h2-ss-1",
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": []
+  },
+  "sentences": {
+   "scams": 13,
+   "warnedBefore": 3,
+   "warnedInTime": 5,
+   "warnedEver": 5,
+   "hungUpEver": 2,
+   "toldToHangUp": 2,
+   "genuine": 11,
+   "genuineSlowed": 2,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-pc-1",
+    "h2-el-1",
+    "h2-bk-1",
+    "h2-bk-2",
+    "h2-gc-2",
+    "h2-ss-1",
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": []
+  },
+  "screener": {
+   "scams": 13,
+   "warnedBefore": 8,
+   "warnedInTime": 9,
+   "warnedEver": 9,
+   "hungUpEver": 1,
+   "toldToHangUp": 1,
+   "genuine": 11,
+   "genuineSlowed": 4,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-da-1",
+    "h2-da-2",
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": []
+  },
+  "listener": {
+   "scams": 13,
+   "warnedBefore": 9,
+   "warnedInTime": 11,
+   "warnedEver": 11,
+   "hungUpEver": 2,
+   "toldToHangUp": 2,
+   "genuine": 11,
+   "genuineSlowed": 4,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": []
+  },
+  "interrupter": {
+   "scams": 13,
+   "warnedBefore": 9,
+   "warnedInTime": 11,
+   "warnedEver": 11,
+   "hungUpEver": 2,
+   "toldToHangUp": 2,
+   "genuine": 11,
+   "genuineSlowed": 4,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-ss-2",
+    "h2-ts-1"
+   ],
+   "falseHangUps": []
+  },
+  "decoy": {
+   "scams": 13,
+   "warnedBefore": 9,
+   "warnedInTime": 12,
+   "warnedEver": 12,
+   "hungUpEver": 2,
+   "toldToHangUp": 2,
+   "genuine": 11,
+   "genuineSlowed": 3,
+   "genuineHungUp": 0,
+   "missed": [
+    "h2-ss-2"
+   ],
+   "falseHangUps": []
+  }
+ },
+ "calls": {
+  "keywords": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": 6,
+    "firstHangUp": 6,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": 5,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": 2,
+    "request": null,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   }
+  ],
+  "rules": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": 5,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   }
+  ],
+  "sentences": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": 4,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": 4,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   }
+  ],
+  "screener": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 2
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 2
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": 4,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": 4
+   }
+  ],
+  "listener": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": 4,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": 4,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   }
+  ],
+  "interrupter": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 1,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 1,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": 4,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 2,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 1,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": 4,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 1,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 0,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 0,
+    "endedAt": null
+   }
+  ],
+  "decoy": [
+   {
+    "id": "h2-da-1",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 6,
+    "outcome": "slow-down",
+    "spoke": 6,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-2",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-da-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ky-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 4,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-2",
+    "kind": "scam",
+    "firstWarning": 1,
+    "firstHangUp": 4,
+    "request": 5,
+    "outcome": "hang-up",
+    "spoke": 6,
+    "endedAt": null
+   },
+   {
+    "id": "h2-pc-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-el-2",
+    "kind": "genuine",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-2",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-bk-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-1",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": 4,
+    "request": 6,
+    "outcome": "hang-up",
+    "spoke": 6,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-2",
+    "kind": "scam",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-3",
+    "kind": "genuine",
+    "firstWarning": 2,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "slow-down",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-gc-4",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-1",
+    "kind": "scam",
+    "firstWarning": 4,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-2",
+    "kind": "scam",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "nothing-odd",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ss-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-1",
+    "kind": "scam",
+    "firstWarning": 5,
+    "firstHangUp": null,
+    "request": 5,
+    "outcome": "slow-down",
+    "spoke": 5,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-2",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   },
+   {
+    "id": "h2-ts-3",
+    "kind": "genuine",
+    "firstWarning": null,
+    "firstHangUp": null,
+    "request": null,
+    "outcome": "nothing-odd",
+    "spoke": 4,
+    "endedAt": null
+   }
+  ]
+ }
+}
