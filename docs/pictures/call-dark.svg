@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 516" role="img" aria-label="A scam call, and the Interrupter stopping it">
+<style>
+text{font:19px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#e7ede8}
+.w{font-size:15px;font-weight:600;fill:#a5b4ac}.a{fill:#8fd6bb;font-weight:600}.o{font-size:34px;font-weight:700;letter-spacing:-.02em}
+.q{font-weight:700;text-decoration:underline;text-decoration-color:#c9922a;text-decoration-thickness:3px;text-underline-offset:4px}
+.one,.two{opacity:0}.leaf{transform-origin:46px 0}
+@media (prefers-reduced-motion:no-preference){
+.in{animation:in .4s both}
+.one{animation:out .01s 2.2s both}.two{animation:mid 3s 2.2s both}.three{animation:in .01s 5.2s both}
+.leaf{animation:shut 5.4s both}.chain{animation:mid 3s 2.2s both}}
+@keyframes in{from{opacity:0}to{opacity:1}}@keyframes out{from{opacity:1}to{opacity:0}}
+@keyframes mid{0%{opacity:0}1%,99%{opacity:1}100%{opacity:0}}
+@keyframes shut{0%,40%{transform:scaleX(.45)}47%,95%{transform:scaleX(.82)}100%{transform:scaleX(1)}}
+</style>
+<rect x=".75" y=".75" width="638.5" height="514.5" rx="3" fill="#0e1714" stroke="#2d3e37" stroke-width="1.5"/>
+<rect x="39" y="33" width="104" height="157" fill="#f6d98c" stroke="#2d3e37" stroke-width="2"/>
+<g class="leaf"><rect x="46" y="40" width="90" height="150" fill="#0f5b45"/><g fill="none" stroke="#2b8a6e" stroke-width="1.5"><rect x="55" y="50" width="32" height="54"/><rect x="95" y="50" width="32" height="54"/><rect x="55" y="118" width="32" height="60"/><rect x="95" y="118" width="32" height="60"/></g><circle cx="91" cy="66" r="3" fill="#d6a94a"/><circle cx="128" cy="111" r="4.5" fill="#d6a94a"/></g>
+<path class="chain" opacity="0" d="M114 88q14 12 28 0" fill="none" stroke="#b8892b" stroke-width="3" stroke-dasharray="4 2.5"/>
+<text x="176" y="112" class="o one">Nothing odd yet</text><text x="176" y="112" class="o two">Slow down</text>
+<g class="three"><rect x="164" y="74" width="414" height="56" rx="3" fill="#c8321f"/><text x="180" y="113" class="o" style="fill:#fff">Hang up and call back</text></g>
+<path d="M32 212H608" stroke="#2d3e37" stroke-width="1.5"/>
+<g class="in" style="animation-delay:1s"><text x="32" y="236" class="w">Caller</text><text x="32" y="263">Last month's bill was not updated in our system. Your</text><text x="32" y="290"><tspan class="q">power will be disconnected</tspan> tonight at nine thirty.</text></g>
+<g class="in" style="animation-delay:4s"><text x="32" y="334" class="w">Caller</text><text x="32" y="361"><tspan class="q">Download one small app</tspan> from the link I am sending. Then</text><text x="32" y="388"><tspan class="q">pay ten rupees</tspan> so I can update your bill.</text></g>
+<g class="in" style="animation-delay:6.2s"><text x="32" y="432" class="w">The Interrupter</text><text x="32" y="459" class="a">Before we go on, who's asking? Which bill or case number</text><text x="32" y="486" class="a">is this payment for, and where is it published?</text></g>
+</svg>
