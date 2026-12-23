@@ -1,0 +1,47 @@
+{
+  "name": "whos-asking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Six voice agents that stand between one person and a scam call.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "runtime": "node scripts/copy-runtime.mjs",
+    "predev": "npm run runtime",
+    "dev": "next dev",
+    "prebuild": "npm run runtime",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "record": "node --experimental-transform-types art/record.ts",
+    "pack": "node --experimental-transform-types --no-warnings art/pack.ts",
+    "card": "node --experimental-transform-types --no-warnings art/card.ts",
+    "lineup": "node lineup/run.ts spent held"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "@vercel/functions": "^4.0.7",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "kokoro-js": "1.2.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

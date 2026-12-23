@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.vercel/
+test-results/
+playwright-report/
+art/out/
+__pycache__/
+.DS_Store
+lineup/.cache/
+public/ort/
+.ruff_cache/
+.claude/
