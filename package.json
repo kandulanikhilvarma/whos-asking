@@ -22,7 +22,8 @@
     "record": "node --experimental-transform-types art/record.ts",
     "pack": "node --experimental-transform-types --no-warnings art/pack.ts",
     "card": "node --experimental-transform-types --no-warnings art/card.ts",
-    "lineup": "node lineup/run.ts spent held"
+    "readme": "node --experimental-transform-types --no-warnings art/readme.ts",
+    "lineup": "node lineup/run.ts spent held && node lineup/picture.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.2",

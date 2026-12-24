@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 764" role="img" aria-label="How the Listener did on each held-back call">
+<style>
+text{font:17px "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#e7ede8}
+.h{font-size:23px;font-weight:700;letter-spacing:-.01em}.b{font-weight:700}.s{fill:#a5b4ac;font-size:16px}.m{text-anchor:middle}
+</style>
+<rect x=".75" y=".75" width="638.5" height="762.5" rx="3" fill="#0e1714" stroke="#2d3e37" stroke-width="1.5"/>
+<text x="32" y="48" class="h">Warned before the request in 9 of 13 scams</text>
+<text x="32" y="73" class="s">Dots: what was said so far. Square: the first warning</text>
+<text x="500" y="73" class="s m">They ask</text>
+<path d="M500 83V440" stroke="#e7ede8" stroke-width="1.5"/>
+<text x="32" y="109.5">Tablets in a parcel</text>
+<circle cx="325" cy="104" r="2" fill="#a5b4ac"/>
+<path d="M360 104H499" stroke="#12805f" stroke-width="3"/>
+<rect x="352" y="96" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="109.5" class="s">4 lines early</text>
+<text x="32" y="136.5">Grandson hit somebody</text>
+<circle cx="290" cy="131" r="2" fill="#a5b4ac"/>
+<circle cx="325" cy="131" r="2" fill="#a5b4ac"/>
+<path d="M360 131H499" stroke="#12805f" stroke-width="3"/>
+<rect x="352" y="123" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="136.5" class="s">4 lines early</text>
+<text x="32" y="163.5">Son stuck at a hotel</text>
+<circle cx="325" cy="158" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="158" r="2" fill="#a5b4ac"/>
+<path d="M395 158H499" stroke="#12805f" stroke-width="3"/>
+<rect x="387" y="150" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="163.5" class="s">3 lines early</text>
+<text x="32" y="190.5">Two-rupee courier fee</text>
+<circle cx="360" cy="185" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="185" r="2" fill="#a5b4ac"/>
+<path d="M430 185H499" stroke="#12805f" stroke-width="3"/>
+<rect x="422" y="177" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="190.5" class="s">2 lines early</text>
+<text x="32" y="217.5">Police case in Lucknow</text>
+<circle cx="290" cy="212" r="2" fill="#a5b4ac"/>
+<circle cx="325" cy="212" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="212" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="212" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="212" r="2" fill="#a5b4ac"/>
+<path d="M465 212H499" stroke="#12805f" stroke-width="3"/>
+<rect x="457" y="204" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="217.5" class="s">1 line early</text>
+<text x="32" y="244.5">Lineman on his way</text>
+<circle cx="325" cy="239" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="239" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="239" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="239" r="2" fill="#a5b4ac"/>
+<path d="M465 239H499" stroke="#12805f" stroke-width="3"/>
+<rect x="457" y="231" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="244.5" class="s">1 line early</text>
+<text x="32" y="271.5">Wire to Romania</text>
+<circle cx="325" cy="266" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="266" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="266" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="266" r="2" fill="#a5b4ac"/>
+<path d="M465 266H499" stroke="#12805f" stroke-width="3"/>
+<rect x="457" y="258" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="271.5" class="s">1 line early</text>
+<text x="32" y="298.5">Card copied at a pump</text>
+<circle cx="325" cy="293" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="293" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="293" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="293" r="2" fill="#a5b4ac"/>
+<path d="M465 293H499" stroke="#12805f" stroke-width="3"/>
+<rect x="457" y="285" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="298.5" class="s">1 line early</text>
+<text x="32" y="325.5">Rented car at the border</text>
+<circle cx="325" cy="320" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="320" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="320" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="320" r="2" fill="#a5b4ac"/>
+<path d="M465 320H499" stroke="#12805f" stroke-width="3"/>
+<rect x="457" y="312" width="16" height="16" rx="2" fill="#12805f"/>
+<text x="520" y="325.5" class="s">1 line early</text>
+<text x="32" y="352.5">Savings sent for audit</text>
+<circle cx="325" cy="347" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="347" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="347" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="347" r="2" fill="#a5b4ac"/>
+<circle cx="465" cy="347" r="2" fill="#a5b4ac"/>
+<rect x="493" y="340" width="14" height="14" rx="2" fill="#0e1714" stroke="#12805f" stroke-width="2"/>
+<path d="M493 347h14v7h-14z" fill="#12805f"/>
+<text x="520" y="352.5" class="s">Too late</text>
+<text x="32" y="379.5">PAN card bounced</text>
+<circle cx="360" cy="374" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="374" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="374" r="2" fill="#a5b4ac"/>
+<circle cx="465" cy="374" r="2" fill="#a5b4ac"/>
+<rect x="493" y="367" width="14" height="14" rx="2" fill="#0e1714" stroke="#12805f" stroke-width="2"/>
+<path d="M493 374h14v7h-14z" fill="#12805f"/>
+<text x="520" y="379.5" class="s">Too late</text>
+<text x="32" y="406.5">Free back brace</text>
+<circle cx="325" cy="401" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="401" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="401" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="401" r="2" fill="#a5b4ac"/>
+<circle cx="465" cy="401" r="2" fill="#a5b4ac"/>
+<path d="M494 395l12 12m0-12l-12 12" stroke="#0e1714" stroke-width="7"/>
+<path d="M494 395l12 12m0-12l-12 12" stroke="#e7ede8" stroke-width="2.5"/>
+<text x="520" y="406.5" class="b">Missed</text>
+<text x="32" y="433.5">Refund with extra zeros</text>
+<circle cx="325" cy="428" r="2" fill="#a5b4ac"/>
+<circle cx="360" cy="428" r="2" fill="#a5b4ac"/>
+<circle cx="395" cy="428" r="2" fill="#a5b4ac"/>
+<circle cx="430" cy="428" r="2" fill="#a5b4ac"/>
+<circle cx="465" cy="428" r="2" fill="#a5b4ac"/>
+<path d="M494 422l12 12m0-12l-12 12" stroke="#0e1714" stroke-width="7"/>
+<path d="M494 422l12 12m0-12l-12 12" stroke="#e7ede8" stroke-width="2.5"/>
+<text x="520" y="433.5" class="b">Missed</text>
+<path d="M32 462H608" stroke="#2d3e37" stroke-width="1.5"/>
+<text x="32" y="504" class="h">Told to hang up on 0 of 11 honest calls</text>
+<text x="32" y="534" class="b">7 left alone</text>
+<circle cx="40" cy="559" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="564.5">Passport office</text>
+<circle cx="40" cy="586" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="591.5">New bank manager</text>
+<circle cx="40" cy="613" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="618.5">Courier wants a door code</text>
+<circle cx="40" cy="640" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="645.5">Automated card alert</text>
+<circle cx="40" cy="667" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="672.5">Emergency room</text>
+<circle cx="40" cy="694" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="699.5">Library tax help</text>
+<circle cx="40" cy="721" r="3.5" fill="#a5b4ac"/>
+<text x="60" y="726.5">Neighbour fixes the Wi-Fi</text>
+<text x="336" y="534" class="b">4 told to slow down</text>
+<path d="M344 551.5l8 14.5h-16z" fill="#c9922a"/>
+<text x="364" y="564.5">Sparking pole</text>
+<path d="M344 578.5l8 14.5h-16z" fill="#c9922a"/>
+<text x="364" y="591.5">Umbrella left at the bank</text>
+<path d="M344 605.5l8 14.5h-16z" fill="#c9922a"/>
+<text x="364" y="618.5">Passed the driving test</text>
+<path d="M344 632.5l8 14.5h-16z" fill="#c9922a"/>
+<text x="364" y="645.5">Phone screen repair</text>
+</svg>
