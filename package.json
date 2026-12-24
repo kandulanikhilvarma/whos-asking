@@ -20,6 +20,8 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "record": "node --experimental-transform-types art/record.ts",
+    "screens": "node --experimental-transform-types --no-warnings art/film/screens.ts",
+    "film": "node --experimental-transform-types --no-warnings art/film/make.ts",
     "pack": "node --experimental-transform-types --no-warnings art/pack.ts",
     "card": "node --experimental-transform-types --no-warnings art/card.ts",
     "readme": "node --experimental-transform-types --no-warnings art/readme.ts",

@@ -16,11 +16,12 @@ clips)
   shot --shot hero --frames 0:96:1 --samples 24 --scale 70
   ;;
 film)
-  # Twelve new pictures a second: enough for slow moves, and half the wait.
-  shot --shot film-ring --frames 0:216:2 --samples 20
-  shot --shot film-push --frames 0:336:2 --samples 20
-  shot --shot film-bell --frames 0:240:2 --samples 20
-  shot --shot film-chain --frames 0:336:2 --samples 20
-  shot --shot film-shut --frames 0:312:2 --samples 20
+  # Only the frames where something moves. art/film/ holds the last one of each and adds the camera push.
+  shot --shot night-ring --frames 0:8:1 --samples 16
+  shot --shot night-push --frames 0:60:1 --samples 16
+  shot --shot night-strain --frames 0:36:1 --samples 16
+  shot --shot night-bell --frames 0:42:1 --samples 16
+  shot --shot night-shut --frames 0:27:1 --samples 16
+  shot --shot night-near --frames 0:24:1 --samples 16
   ;;
 esac

@@ -1,0 +1,41 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>The film's stage</title>
+<style id="site"></style>
+<style>
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  :root { --lamp: #f3e2b3; --mint: #cfeadd; --deep: #0a3b2d; }
+  html, body { margin: 0; min-height: 0; overflow: hidden; background: var(--deep); }
+  body { display: block; }
+  #stage { position: relative; overflow: hidden; color: var(--lamp); }
+  .scene, .fill { position: absolute; inset: 0; overflow: hidden; }
+  .scene { visibility: hidden; }
+  .shot { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+  .shade { position: absolute; inset: 0; }
+  .say { position: absolute; font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; }
+  .say b { display: block; margin-bottom: 0.45em; font-size: 0.34em; font-weight: 600; letter-spacing: -0.01em; }
+  .say span, .big span { display: inline-block; white-space: pre; }
+  .say em { font-style: normal; color: #ffc65c; }
+  .agent { color: var(--mint); }
+  .cost { background: var(--lamp); color: var(--door); }
+  .big { position: absolute; font-weight: 800; letter-spacing: -0.055em; line-height: 0.9; white-space: nowrap; }
+  .note { position: absolute; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+  .leaf { position: absolute; inset: 0; background: var(--door); transform-origin: left; }
+  .leaf i { position: absolute; border: 5px solid; border-color: #0a4132 #1d7a60 #1d7a60 #0a4132; }
+  .leaf .knob { width: 74px; height: 74px; border: 0; border-radius: 50%; background: #d9a944; }
+  .card { position: absolute; left: 0; top: 0; padding: 28px; background: var(--paper); color: var(--ink); border-radius: 3px; transform-origin: 0 0; font-size: 17px; }
+  .bar { position: relative; }
+  .bar > div { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  .panes { display: grid; gap: 28px; margin-top: 24px; }
+  .pane { position: relative; overflow: hidden; }
+  .pane [role="log"] { max-height: none; overflow: visible; }
+  .tile { position: absolute; overflow: hidden; background: var(--door); }
+  .tile p { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.55em 0.8em 0.6em; background: var(--door); color: var(--mint); line-height: 1.12; letter-spacing: -0.02em; }
+  .tile strong { display: block; color: var(--lamp); font-weight: 800; font-size: 1.35em; }
+  .marks { position: absolute; padding: 44px 48px; background: var(--paper); color: var(--ink); border-radius: 3px; }
+  .marks div { display: flex; flex-wrap: wrap; }
+  .marks svg { max-width: none; }
+  .try { display: inline-block; padding: 0.5em 0.8em; background: var(--lamp); color: var(--deep); border-radius: 3px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+</style>
+<div id="stage"></div>
+<script src="stage.js"></script>

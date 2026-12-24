@@ -6,7 +6,6 @@
 A shot is a function of time, so any frame can be rendered alone and a stopped render can be picked up again.
 """
 import argparse
-import json
 import math
 import sys
 import time
@@ -552,56 +551,71 @@ def lock(p):
 
 
 def film(p, only):
-    """The film's five scenes in one hallway at night. Lines and lengths come from content/film.ts."""
-    script = {s["id"]: s for s in json.loads((OUT / "film" / "lines.json").read_text("utf-8"))["scenes"]}
-    said = [line["at"] for line in script[only]["lines"]]
-    h = House(p)
-    warm = night()
-    base = warm.data.energy
-    glow = h.outside.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-    glow.default_value = 1.6
-    hand = phone(p, (.8, -.72, 0), 24, 1.25)
-    cord(p)
-    rest = hand.location.copy()
-    if only == "bell":
-        box((.5, .3, .03), (1.0, -.2, .985), p.floor, None, .006)
-        dome, button = bell(p, (.92, -.24, 1.0), 1.25)
-        # A small lamp behind the door: a wide one leaves bright grains on the desk.
-        warm.data.size = .06
-        base *= .7
-        warm.data.energy = base
-        light((1.5, -1.1, 1.8), 16, .5, "#FFE9C4", (.92, -.24, 1.03))
-        light((-.3, -1.5, 1.7), 14, .6, "#9FC2D8", (0, 0, 1.1))
+    """The film's shots: the same hallway after dark, painted deep green so the light at the door is the brightest thing in it.
 
-    def at(t):
-        long = script[only]["seconds"]
-        k = t / long
-        warm.location.x = -.75 + .12 * math.sin(t * .9)
-        if only == "ring":
-            rattle = (t % 3) < 1.5
-            hand.location = rest + Vector((0, 0, .004 * abs(math.sin(t * 40)) if rattle else 0))
-            hand.rotation_euler = (0, .03 * math.sin(t * 46) if rattle else 0, 0)
-            h.open(.6)
-            camera((1.95 - .25 * k, -3.0 + .3 * k, .78 + .2 * k), (.42, -.45, .47 + .12 * k), 34, (.8, -.72, .15), 4)
-        elif only == "push":
-            step = 3.4 * ease(t, said[0], said[0] + 1.6) + 3.6 * ease(t, said[1], said[1] + 1.4) + 4.4 * ease(t, said[2], said[2] + 1.2)
-            h.open(.6 + step)
-            warm.data.energy = base * (.55 + .06 * step)
-            camera((1.62 - .25 * k, -2.55 + .5 * k, 1.42), (.25, -.1, 1.08), 42, (.45, -.1, 1.2), 4)
-        elif only == "bell":
-            hit = ease(t, .5, .6) * (1 - ease(t, .66, .85))
+    The camera stands still and only the moving part of each shot is rendered. art/film/stage.js holds the last
+    frame and adds the slow push, which is what lets an ordinary laptop make a smooth 1080p film.
+    """
+    for m, color in ((p.wall, "#2F765E"), (p.trim, "#419074"), (p.floor, "#A06F42")):
+        m.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = rgb(color)
+    h = House(p)
+    glow = h.outside.data.materials[0].node_tree.nodes["Principled BSDF"]
+    glow.inputs["Emission Color"].default_value = rgb("#FF8A14")
+    glow.inputs["Emission Strength"].default_value = 1.25
+    light((-2.4, -2.6, 2.9), 62, 2.2, "#A8E0CC", (0, 0, 1))
+    # A lamp somewhere behind the camera: it warms the brass and keeps the dark side of the room green, not black.
+    light((2.4, -2.6, 2.0), 58, .8, "#FFC07A", (.5, 0, .8))
+    warm = light((-.8, 1.6, 1.9), 700, .3, "#FF9B30", (.75, -1.0, .3))
+    if only == "bell":
+        warm.data.energy, warm.data.size = 60, .1
+        light((.2, -1.2, 1.7), 12, .35, "#FFE2B0", (.8, -.26, 1.03))
+    base = warm.data.energy
+
+    if only == "ring":
+        hand = phone(p, (.62, -.86, 0), 16, 1.25)
+        cord(p).hide_render = True
+        rest = hand.location.copy()
+        h.open(3.2)
+        camera((.86, -2.02, .3), (.3, -.5, .27), 40, (.62, -.95, .14), 2.2)
+
+        def at(t):
+            hand.location = rest + Vector((0, 0, .005 * abs(math.sin(t * 40))))
+            hand.rotation_euler = (0, .045 * math.sin(t * 46), 0)
+    elif only == "push":
+        # One second a step. Each thing the caller says pushes the door a little further.
+        camera((1.2, -2.35, 1.5), (-.12, -.1, 1.16), 36, (.45, -.1, 1.2), 4)
+
+        def at(t):
+            h.open(.8 + 3.6 * ease(t, 0, .7) + .35 * ringing(t, .6, 2.4, 4) + 3.4 * ease(t, 1, 1.7) + .35 * ringing(t, 1.6, 2.4, 4))
+    elif only == "near":
+        # The third push, from close by: the light through the gap falls right across the picture.
+        camera((1.0, -1.25, 1.36), (.16, -.08, 1.2), 40, (.45, -.1, 1.2), 2.8)
+
+        def at(t):
+            h.open(7.8 + 2.8 * ease(t, 0, .55) + .3 * ringing(t, .45, 2.4, 5))
+    elif only == "strain":
+        camera((1.02, -.95, 1.42), (.3, -.05, 1.25), 44, (.48, -.1, 1.29), 2.4)
+
+        def at(t):
+            h.open(7.8 + 4.4 * ease(t, 0, .4) - .9 * abs(ringing(t, .4, 2.6, 2.6)))
+    elif only == "bell":
+        box((2.4, .4, .03), (.9, -.24, .985), p.floor, None, .006)
+        dome, button = bell(p, (.8, -.26, 1.0), 1.25)
+        h.open(6)
+        camera((1.02, -.8, 1.16), (.66, -.2, 1.075), 46, (.8, -.3, 1.04), 2.8)
+
+        def at(t):
+            hit = ease(t, .03, .1) * (1 - ease(t, .16, .34))
             button.location.z = .049 - .0062 * hit
-            shake = ringing(t, .6, 11, 2.2)
-            dome.rotation_euler = (.05 * shake, .03 * shake, 0)
-            h.open(10.4 + .8 * ringing(t, said[1], 1.2, 1.5))
-            camera((1.34 - .06 * k, -.92, 1.24), (.72, -.16, 1.1), 44, (.92, -.26, 1.05), 2.8)
-        elif only == "chain":
-            h.open(1 + 11.2 * ease(t, .5, 1.1) - 1 * abs(ringing(t, 1.1, 2, 2.4)) - 1.2 * abs(ringing(t, said[2], 1.3, 1.2)))
-            camera((1.06 - .1 * k, -.86 + .1 * k, 1.44), (.46, -.07, 1.27), 52, (.48, -.12, 1.29), 3.2)
-        else:
-            h.open(10.4 * (1 - ease(t, .3, 1.7)))
-            warm.data.energy = base * (1 - .5 * ease(t, .3, 1.7))
-            camera((1.3 + .3 * k, -2.4 - .5 * k, 1.3 - .05 * k), (.12, -.1, 1.02), 40)
+            shake = ringing(t, .1, 9, 2.6)
+            dome.rotation_euler = (.06 * shake, .04 * shake, 0)
+    else:
+        camera((1.35, -2.75, 1.36), (-.1, -.1, 1.1), 36, (.3, -.1, 1.1), 5)
+
+        def at(t):
+            shut = ease(t, 0, .8)
+            h.open(9 * (1 - shut))
+            warm.data.energy = base * (1 - .4 * shut)
     return at
 
 
@@ -616,8 +630,8 @@ SHOTS = {
     "lock": (lock, 2.5, (720, 720)),
     "social": (lambda p: hero(p, True), 4, (1200, 630)),
 }
-for scene in ("ring", "push", "bell", "chain", "shut"):
-    SHOTS[f"film-{scene}"] = (lambda p, s=scene: film(p, s), None, (960, 540))
+for scene in ("ring", "push", "near", "strain", "bell", "shut"):
+    SHOTS[f"night-{scene}"] = (lambda p, s=scene: film(p, s), None, (1920, 1080))
 
 
 def setup(engine, samples, size, scale):
@@ -658,12 +672,13 @@ def main():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     make, _, size = SHOTS[o.shot]
     setup(o.engine, o.samples, size, o.scale)
-    if o.shot.startswith("film") or o.shot in ("social", "hero-night"):
+    if o.shot.startswith("night") or o.shot in ("social", "hero-night"):
         bpy.context.scene.world.node_tree.nodes["Background"].inputs[1].default_value = .1
     at = make(Paint())
+    fps = 30 if o.shot.startswith("night") else FPS
     jobs = [(o.at, OUT / f"{o.shot}.png")] if o.at is not None else []
     if o.frames:
-        jobs = [(f / FPS, OUT / o.shot / f"{f:04d}.png") for f in range(*map(int, o.frames.split(":")))]
+        jobs = [(f / fps, OUT / o.shot / f"{f:04d}.png") for f in range(*map(int, o.frames.split(":")))]
     for t, path in jobs:
         if o.frames and path.exists():
             continue

@@ -41,7 +41,7 @@ Corners are 3px. There are no card shadows and no gradients. One thing moves: th
 
 Every picture is one house. [`art/house.py`](../art/house.py) builds the door, phone, bell, chain and the rest from numbers, so a hinge moved once is moved everywhere. [`art/render.sh`](../art/render.sh) renders it and [`art/pack.ts`](../art/pack.ts) makes the web files.
 
-The film is 60 seconds at 12 new pictures a second, chosen so an ordinary laptop could render it. Its script, captions and written version come from one file, [`content/film.ts`](../content/film.ts).
+The film is 65 seconds at 30 pictures a second. Blender renders only the frames where something in the house moves. [`art/film/`](../art/film/) adds the words, the slow camera, the music and the product, whose screens are taken from the running site and never redrawn. The words are part of the picture, timed to the voice, in lamp yellow for callers and mint for agents. Captions are there too, off until asked for. Script, captions and written version come from one file, [`content/film.ts`](../content/film.ts).
 
 ## Reach
 

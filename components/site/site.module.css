@@ -178,10 +178,10 @@
   }
 }
 
-/* The film sits in the dark, as it was lit. */
+/* The film sits in the same green it was lit with. */
 .night {
   padding-block: var(--s6);
-  background: #0c1512;
+  background: #0a3b2d;
   color: #e7ede8;
 }
 .film {
@@ -192,7 +192,7 @@
 .film video {
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #000;
+  background: #0f5b45;
 }
 .film summary {
   cursor: pointer;

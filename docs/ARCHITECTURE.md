@@ -43,7 +43,7 @@ flowchart TB
 | `components/`, `app/` | Screens | Anything above |
 | `content/` | Words, sample calls, sources, scores for display | `core/`, `lineup/results` |
 | `lineup/` | Test calls, scoring, training of the sentence layer, results | `core/` |
-| `art/` | Blender scene, render and packing scripts | `content/`, `adapters/` |
+| `art/` | Blender scene, the film, render and packing scripts | `core/`, `content/`, `adapters/` |
 
 ## Listening on the device
 
