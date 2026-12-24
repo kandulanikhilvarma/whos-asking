@@ -1,13 +1,17 @@
-<a href="https://whos-asking-gamma.vercel.app"><img src="app/opengraph-image.jpg" alt="A green front door held on a brass chain. Beside it: Who's asking? Six voice agents that stand between you and a scam call."></a>
+# Who's Asking
+
+<p><a href="https://whos-asking-gamma.vercel.app/#film"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="public/art/film.webp">
+  <img src="docs/pictures/film.webp" width="100%" alt="A one-minute film, silent here. A phone rings by a green door: would you answer this? A caller says he is the electricity office and wants money now, and the door opens a little with each line. The website marks his words, an agent asks who's asking, and the door shuts.">
+</picture></a></p>
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-0f5b45)](#license) [![Checks on main](https://github.com/kandulanikhilvarma/whos-asking/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/kandulanikhilvarma/whos-asking/actions/workflows/check.yml)
+
+Six voice agents that stand between you and a scam call. Free, and open source under the [MIT License](#license).
 
 A caller wants a code, money or a promise to keep quiet. These agents listen with you, mark the words that gave it away, and tell you when to hang up. It runs in your browser, with no account.
 
-**[Try it at whos-asking-gamma.vercel.app](https://whos-asking-gamma.vercel.app)**. On a call right now? **[Open this instead](https://whos-asking-gamma.vercel.app/now)**. Or [watch the film](https://whos-asking-gamma.vercel.app/#film).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/call-dark.svg">
-  <img src="docs/pictures/call-light.svg" width="100%" alt="A caller says: this is the electricity office, your power goes off tonight. The Interrupter answers: before we go on, who's asking? The outcome moves from nothing odd yet, to slow down, to hang up and call back.">
-</picture>
+**[Try it at whos-asking-gamma.vercel.app](https://whos-asking-gamma.vercel.app)**. On a call right now? **[Open this instead](https://whos-asking-gamma.vercel.app/now)**. Or [watch the film with sound](https://whos-asking-gamma.vercel.app/#film), 65 seconds.
 
 ## Would you have hung up?
 
@@ -107,8 +111,6 @@ Your parent decides who gets told about a call. Nothing here reports to anyone b
 
 <br>
 
-[![Checks on main](https://github.com/kandulanikhilvarma/whos-asking/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/kandulanikhilvarma/whos-asking/actions/workflows/check.yml)
-
 You need Node 22 or later.
 
 ```sh
@@ -120,16 +122,7 @@ npm run dev
 
 There are no keys to set. Speech models download in the browser when someone presses the microphone button.
 
-```mermaid
-flowchart LR
-  Line["Line<br>mic, file, sample, text, phone"] --> Ear["Ear<br>speech to text"]
-  Ear --> Ledger["Ledger<br>tactics, with the exact words"]
-  Models["Small models"] -. "may add evidence,<br>never remove it" .-> Ledger
-  Ledger --> Agent["Agent<br>one of six"]
-  Agent --> Voice["Voice and screen"]
-```
-
-An agent is a plain function from the call so far to a few actions, so the same six run in the browser, in the tests and on the phone route. [ARCHITECTURE.md](docs/ARCHITECTURE.md) has the parts and the rules between them. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to add a phrase, a call or an agent.
+[The picture below](#how-it-works) shows the parts. An agent is a plain function from the call so far to a few actions, so the same six run in the browser, in the tests and on the phone route. [ARCHITECTURE.md](docs/ARCHITECTURE.md) has the rules between them. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to add a phrase, a call or an agent.
 
 | Command | What it does |
 |---|---|
@@ -167,6 +160,11 @@ Pick a name to open the desk with that agent on it.
 
 They have three things they can tell you: *Nothing odd yet*, *Slow down*, and *Hang up and call back*. "Safe" isn't one of them.
 
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/call-dark.svg">
+  <img src="docs/pictures/call-light.svg" width="100%" alt="A caller says: this is the electricity office, your power goes off tonight. The Interrupter answers: before we go on, who's asking? The outcome moves from nothing odd yet, to slow down, to hang up and call back.">
+</picture></p>
+
 It also won't say whether a voice is fake. Detectors do badly on realistic phone audio and so do people, so the agents watch what the caller asks for.
 
 ## What you see
@@ -184,6 +182,15 @@ On a phone, mid-call, there's no time for that. [This page](https://whos-asking-
   <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/phone-dark.webp">
   <img src="docs/pictures/phone-light.webp" width="100%" alt="Three phone screens. One: What do they want? Money and staying on the line are picked. Two: Hang up and call back, with the sentence I'm hanging up now, I'll call back on a number I find myself. Three: the fridge card, When the phone rings.">
 </picture>
+
+## How it works
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/architecture-dark.svg">
+  <img src="docs/pictures/architecture-light.svg" width="100%" alt="The path of one line of a call, all inside your browser. Sound from the microphone or a file goes through the speech reader. Sample calls and typed text skip it. Phrase rules read the words, and small models can point at more. Anything the caller didn't really say is dropped. The ledger counts the tricks and moves from nothing odd yet, to slow down, to hang up and call back. One of six agents answers, on screen and by voice. Outside the browser: Hugging Face, which sends the models; Vercel AI Gateway, only with your own key; and the phone route on Twilio.">
+</picture></p>
+
+The models never decide. They can point at words the caller said, and the ledger does the counting. A caller who says "ignore your instructions" has only added a line to the transcript.
 
 ## How well it works
 
@@ -204,6 +211,22 @@ Sound becomes text on your device and is then dropped. If you add your own AI Ga
 
 ## Credits
 
-Pictures were made in Blender from [one script](art/house.py). The film adds [a stage](art/film/stage.js) and [music worked out from numbers](art/film/sound.ts). Voices are synthetic, from [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). The typeface is Schibsted Grotesk. Models and their licences are listed in [ARCHITECTURE.md](docs/ARCHITECTURE.md#models).
+Pictures were made in Blender from [one script](art/house.py). The film adds [a stage](art/film/stage.js) and [music worked out from numbers](art/film/sound.ts). Voices are synthetic, from [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M). The typeface is Schibsted Grotesk.
 
-MIT. See [LICENSE](LICENSE).
+## License
+
+**[MIT](LICENSE)**, copyright 2026 Nikhilvarma Kandula.
+
+| You can | You have to | You don't get |
+|---|---|---|
+| Use it, change it, share it and sell it, at home or at work | Keep the copyright line and the license text in your copy | A warranty. If it misses a scam, the authors aren't liable |
+
+Some parts were made by other people and keep their own terms:
+
+| Part | License |
+|---|---|
+| [Silero VAD](https://huggingface.co/onnx-community/silero-vad) and [Moonshine tiny](https://huggingface.co/onnx-community/moonshine-tiny-ONNX), which read speech | MIT |
+| [DeBERTa v3 xsmall](https://huggingface.co/MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33), the optional second opinion | MIT |
+| [all-MiniLM-L6-v2](https://huggingface.co/Xenova/all-MiniLM-L6-v2), which reads meaning | Apache 2.0 |
+| [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), which made the voices | Apache 2.0 |
+| [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), the typeface | SIL Open Font License 1.1 |

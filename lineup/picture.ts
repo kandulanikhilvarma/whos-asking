@@ -43,7 +43,7 @@ export const TITLE: Record<string, string> = {
   "h2-ts-3": "Phone screen repair",
 };
 
-const THEMES = {
+export const THEMES = {
   light: { paper: "#f2f4f1", ink: "#12201b", soft: "#4b5b54", line: "#c6cfc8", mark: "#077857" },
   dark: { paper: "#0e1714", ink: "#e7ede8", soft: "#a5b4ac", line: "#2d3e37", mark: "#12805f" },
 };

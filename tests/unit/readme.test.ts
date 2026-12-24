@@ -1,5 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { draw as drawParts } from "@/art/architecture";
+import { FILM_SECONDS } from "@/content/film";
 import sources from "@/content/sources.json";
 import { AGENTS } from "@/core/agents";
 import { HELD_CALLS } from "@/lineup/calls-held";
@@ -38,6 +40,17 @@ describe("the README", () => {
 
   it.each(["light", "dark"] as const)("has a %s score picture drawn from the latest results", (theme) => {
     expect(text(`docs/pictures/score-${theme}.svg`), "Run node lineup/picture.ts").toBe(draw(held.calls.listener, theme));
+  });
+
+  it.each(["light", "dark"] as const)("has a %s picture of the parts that matches its script", (theme) => {
+    expect(text(`docs/pictures/architecture-${theme}.svg`), "Run npm run architecture").toBe(drawParts(theme));
+  });
+
+  it("gives the film's real length and the license in LICENSE", () => {
+    expect(readme).toContain(`with sound](https://whos-asking-gamma.vercel.app/#film), ${Math.round(FILM_SECONDS)} seconds.`);
+    const [name, , copyright] = text("LICENSE").split("\n");
+    expect(name).toBe("MIT License");
+    expect(readme).toContain(`**[MIT](LICENSE)**, ${copyright!.replace("Copyright (c)", "copyright")}.`);
   });
 
   it("quotes real calls, and tells the truth about how they went", () => {

@@ -73,6 +73,8 @@ if (want("film")) {
       writeFileSync(`${OUT}/film.vtt`, `WEBVTT\n\n${cues.join("\n\n")}\n`);
       run("-i", master, "-c:v", "libx264", "-preset", "slow", "-crf", "24", ...HD, "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", `${OUT}/film.mp4`);
       run("-i", master, "-c:v", "libvpx-vp9", "-crf", "36", "-b:v", "0", "-row-mt", "1", "-tile-columns", "2", "-cpu-used", "4", ...HD, "-c:a", "libopus", "-b:a", "96k", `${OUT}/film.webm`);
+      // GitHub won't play a video file inside a README, so that page gets a silent moving picture.
+      run("-i", master, "-an", "-vf", "fps=12,scale=960:-2:flags=lanczos", "-c:v", "libwebp_anim", "-q:v", "50", "-compression_level", "4", "-loop", "0", "docs/pictures/film.webp");
       run("-ss", "1.4", "-i", master, "-frames:v", "1", "art/out/film/poster.png");
       await picture("art/out/film/poster.png", "film", 1280);
     }

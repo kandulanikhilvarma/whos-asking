@@ -24,6 +24,7 @@
     "film": "node --experimental-transform-types --no-warnings art/film/make.ts",
     "pack": "node --experimental-transform-types --no-warnings art/pack.ts",
     "card": "node --experimental-transform-types --no-warnings art/card.ts",
+    "architecture": "node --experimental-transform-types --no-warnings art/architecture.ts",
     "readme": "node --experimental-transform-types --no-warnings art/readme.ts",
     "lineup": "node lineup/run.ts spent held && node lineup/picture.ts"
   },
